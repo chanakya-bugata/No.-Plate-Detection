@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['Number_Plate']
+
+roboflow:
+  workspace: bharani-ejlrn
+  project: indian-number-plate-detection
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/bharani-ejlrn/indian-number-plate-detection/dataset/3

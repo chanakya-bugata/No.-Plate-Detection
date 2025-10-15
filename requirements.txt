@@ -1,0 +1,6 @@
+ultralytics
+opencv-python
+pytesseract
+pandas
+openpyxl
+tkinter
